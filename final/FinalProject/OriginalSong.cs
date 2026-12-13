@@ -20,7 +20,6 @@ public class OriginalSong : Song
  
     public override string GetSaveString()
     {
-
         return $"OriginalSong|{GetTitle()}|{GetKey()}|{GetTempo()}|{GetDuration()}|{_writer}|{_yearWritten}";
     }
 }
