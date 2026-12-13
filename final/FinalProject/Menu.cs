@@ -1,18 +1,7 @@
 using System;
-using System.Collections.Generic;
 
 public class Menu
 {
-    private SongLibrary _library;
-    private List<Gig> _gigs;
-    private FileManager _fileManager;
-
-    public Menu()
-    {
-        _library = new SongLibrary();
-        _gigs = new List<Gig>();
-        _fileManager = new FileManager("songs.txt");
-    }
 
     public void Run()
     {
